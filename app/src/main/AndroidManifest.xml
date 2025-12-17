@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppTheoDoiThoiTiet"
+        android:usesCleartextTraffic="true"
+        android:windowSoftInputMode="adjustResize"
+        tools:targetApi="35">
+        <activity
+            android:name=".weatherToday.detailCameraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".weatherToday.cameraAnotherPlaceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".me.changePassActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyClb1TqgoizMeHFJJn5wdh0nRCwjTjSSKU" />
+
+        <activity
+            android:name=".me.changeInformationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chat.ChatOneActivity"
+            android:exported="false" />
+        <activity
+            android:name=".weatherToday.WeatherTodayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".baidangthucte.PostActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".me.MeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DangKi"
+            android:exported="false" />
+        <activity
+            android:name=".BottomnavigationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".baidangthucte.bai_dang_thuc_te_Fragment"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.apptheodoithoitiet.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>
