@@ -34,7 +34,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyClb1TqgoizMeHFJJn5wdh0nRCwjTjSSKU" />
+            android:value="your api key" />
 
         <activity
             android:name=".me.changeInformationActivity"
